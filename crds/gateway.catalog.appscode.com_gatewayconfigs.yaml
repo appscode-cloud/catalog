@@ -9473,6 +9473,10 @@ spec:
                     - auth
                     - provider
                     type: object
+                  extraDNSNames:
+                    items:
+                      type: string
+                    type: array
                   host:
                     type: string
                   hostType:
